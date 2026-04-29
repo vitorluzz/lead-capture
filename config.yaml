@@ -1,0 +1,22 @@
+palavras_chave:
+- gráfica digital
+- serigrafia
+- embalagem
+- sinalização
+- corte acrílico
+- comunicação visual
+- brindes personalizados
+- metalúrgica
+cidades:
+- São Paulo, SP
+- Campinas, SP
+- Santo André, SP
+- Guarulhos, SP
+- São Bernardo do Campo, SP
+max_resultados_por_busca: 60
+delay_entre_requisicoes: 3.0
+arquivo_saida: leads_output
+output_dir: output
+navegador_headless: false
+pausa_captcha_segundos: 60
+timeout_ms: 15000

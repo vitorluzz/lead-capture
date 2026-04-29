@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+build/
+dist/
+*.spec
+
+output/*.csv
+output/*.xlsx
+output/*.log
+output/execucao.log
+
+.pytest_cache/
+.mypy_cache/
